@@ -4,10 +4,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Behruzbek007/uztraffic"><b>OQIM AI</b></a> ·
+  <a href="https://github.com/behruzbuilds/uztraffic"><b>OQIM AI</b></a> ·
   <a href="https://oqim.numbo.uz">Live demo</a> ·
-  <a href="https://github.com/Behruzbek007/uztraffic/labels/good%20first%20issue">Good first issues</a> ·
-  <a href="https://github.com/Behruzbek007/uztraffic/discussions">Discussions</a>
+  <a href="https://github.com/behruzbuilds/uztraffic/labels/good%20first%20issue">Good first issues</a> ·
+  <a href="https://github.com/behruzbuilds/uztraffic/discussions">Discussions</a>
 </p>
 
 <picture>
@@ -16,7 +16,7 @@
 </picture>
 
 <p>
-  <a href="https://github.com/Behruzbek007/uztraffic"><picture><source media="(prefers-color-scheme: dark)" srcset="card-oqim-dark.svg"><img src="card-oqim-light.svg" width="49%" alt="OQIM AI — traffic signals run by deep reinforcement learning, open source"></picture></a>
+  <a href="https://github.com/behruzbuilds/uztraffic"><picture><source media="(prefers-color-scheme: dark)" srcset="card-oqim-dark.svg"><img src="card-oqim-light.svg" width="49%" alt="OQIM AI — traffic signals run by deep reinforcement learning, open source"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="card-qarz-dark.svg"><img src="card-qarz-light.svg" width="49%" alt="Yoshkent Qarz — debt accounting system, 1,591 commits, 1,195 tests"></picture>
 </p>
 <p>
